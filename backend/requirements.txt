@@ -1,0 +1,24 @@
+# ── Backend EMSI ChatBot — Multimodal RAG ─────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# PDF extraction
+pymupdf>=1.24.0          # fitz
+
+# Embeddings texte
+sentence-transformers>=3.0.0   # BGE-M3
+
+# Embeddings image
+transformers>=4.40.0     # CLIP
+torch>=2.2.0
+Pillow>=10.0.0
+
+# Vector DB (local, sans Docker)
+qdrant-client>=1.9.0
+
+# LLM local
+ollama>=0.2.1
+
+# Utils
+numpy>=1.26.0
+python-multipart>=0.0.9
